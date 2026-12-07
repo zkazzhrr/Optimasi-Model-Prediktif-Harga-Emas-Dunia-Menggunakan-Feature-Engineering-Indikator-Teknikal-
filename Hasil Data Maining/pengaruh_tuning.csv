@@ -1,0 +1,13 @@
+Skenario,Model,Fitur,MAE sebelum,MAE sesudah,Perubahan MAE (%)
+A: Harga absolut,Random Forest,Tanpa FE,286.99,292.66,1.97
+A: Harga absolut,XGBoost,Tanpa FE,249.38,258.56,3.68
+A: Harga absolut,LightGBM,Tanpa FE,352.9,286.74,-18.75
+A: Harga absolut,Random Forest,Dengan FE,324.64,334.92,3.17
+A: Harga absolut,XGBoost,Dengan FE,362.15,343.6,-5.12
+A: Harga absolut,LightGBM,Dengan FE,367.64,345.89,-5.92
+B: Return,Random Forest,Tanpa FE,107.21,58.75,-45.2
+B: Return,XGBoost,Tanpa FE,87.71,82.67,-5.74
+B: Return,LightGBM,Tanpa FE,63.36,58.81,-7.18
+B: Return,Random Forest,Dengan FE,119.64,61.49,-48.6
+B: Return,XGBoost,Dengan FE,125.46,92.66,-26.15
+B: Return,LightGBM,Dengan FE,65.65,58.92,-10.25

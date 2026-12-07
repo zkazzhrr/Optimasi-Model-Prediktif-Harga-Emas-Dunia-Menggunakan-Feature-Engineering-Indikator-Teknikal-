@@ -1,0 +1,26 @@
+Skenario,Model,Fitur,MAE,RMSE,MAPE (%)
+Pembanding,Baseline naif,-,57.895,82.284,1.286
+A: Harga absolut,Random Forest,Tanpa FE,286.989,407.417,6.02
+A: Harga absolut,XGBoost,Tanpa FE,249.375,369.381,5.222
+A: Harga absolut,LightGBM,Tanpa FE,352.898,470.902,7.456
+A: Harga absolut,Random Forest,Dengan FE,324.641,444.362,6.836
+A: Harga absolut,XGBoost,Dengan FE,362.148,482.178,7.654
+A: Harga absolut,LightGBM,Dengan FE,367.64,487.353,7.772
+A: Harga absolut,Random Forest,Tanpa FE (tuning),292.656,413.101,6.141
+A: Harga absolut,XGBoost,Tanpa FE (tuning),258.557,378.885,5.414
+A: Harga absolut,LightGBM,Tanpa FE (tuning),286.739,403.888,6.026
+A: Harga absolut,Random Forest,Dengan FE (tuning),334.917,454.194,7.06
+A: Harga absolut,XGBoost,Dengan FE (tuning),343.596,465.975,7.245
+A: Harga absolut,LightGBM,Dengan FE (tuning),345.892,469.72,7.292
+B: Return,Random Forest,Tanpa FE,107.213,133.212,2.336
+B: Return,XGBoost,Tanpa FE,87.706,117.616,1.944
+B: Return,LightGBM,Tanpa FE,63.357,86.754,1.409
+B: Return,Random Forest,Dengan FE,119.641,145.95,2.608
+B: Return,XGBoost,Dengan FE,125.465,149.307,2.757
+B: Return,LightGBM,Dengan FE,65.649,90.146,1.45
+B: Return,Random Forest,Tanpa FE (tuning),58.748,82.774,1.303
+B: Return,XGBoost,Tanpa FE (tuning),82.67,107.132,1.824
+B: Return,LightGBM,Tanpa FE (tuning),58.811,84.126,1.309
+B: Return,Random Forest,Dengan FE (tuning),61.491,84.665,1.361
+B: Return,XGBoost,Dengan FE (tuning),92.662,112.761,2.038
+B: Return,LightGBM,Dengan FE (tuning),58.923,83.906,1.311

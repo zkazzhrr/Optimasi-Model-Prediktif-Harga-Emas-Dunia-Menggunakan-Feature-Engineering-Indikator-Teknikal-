@@ -1,0 +1,90 @@
+{
+  "A_harga_absolut": {
+    "Random Forest | Tanpa FE": {
+      "n_estimators": 300,
+      "min_samples_leaf": 1,
+      "max_features": 0.5,
+      "max_depth": 8
+    },
+    "XGBoost | Tanpa FE": {
+      "subsample": 0.85,
+      "n_estimators": 500,
+      "max_depth": 2,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.85
+    },
+    "LightGBM | Tanpa FE": {
+      "subsample": 1.0,
+      "num_leaves": 63,
+      "n_estimators": 200,
+      "min_child_samples": 5,
+      "learning_rate": 0.1,
+      "colsample_bytree": 1.0
+    },
+    "Random Forest | Dengan FE": {
+      "n_estimators": 200,
+      "min_samples_leaf": 1,
+      "max_features": 0.5,
+      "max_depth": 8
+    },
+    "XGBoost | Dengan FE": {
+      "subsample": 1.0,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.85
+    },
+    "LightGBM | Dengan FE": {
+      "subsample": 1.0,
+      "num_leaves": 63,
+      "n_estimators": 200,
+      "min_child_samples": 5,
+      "learning_rate": 0.1,
+      "colsample_bytree": 1.0
+    }
+  },
+  "B_return": {
+    "Random Forest | Tanpa FE": {
+      "n_estimators": 200,
+      "min_samples_leaf": 10,
+      "max_features": 1.0,
+      "max_depth": 3
+    },
+    "XGBoost | Tanpa FE": {
+      "subsample": 1.0,
+      "n_estimators": 100,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "colsample_bytree": 1.0
+    },
+    "LightGBM | Tanpa FE": {
+      "subsample": 1.0,
+      "num_leaves": 15,
+      "n_estimators": 100,
+      "min_child_samples": 40,
+      "learning_rate": 0.01,
+      "colsample_bytree": 1.0
+    },
+    "Random Forest | Dengan FE": {
+      "n_estimators": 200,
+      "min_samples_leaf": 10,
+      "max_features": 1.0,
+      "max_depth": 3
+    },
+    "XGBoost | Dengan FE": {
+      "subsample": 0.85,
+      "n_estimators": 200,
+      "max_depth": 3,
+      "learning_rate": 0.01,
+      "colsample_bytree": 1.0
+    },
+    "LightGBM | Dengan FE": {
+      "subsample": 1.0,
+      "num_leaves": 15,
+      "n_estimators": 100,
+      "min_child_samples": 40,
+      "learning_rate": 0.01,
+      "colsample_bytree": 1.0
+    }
+  }
+}

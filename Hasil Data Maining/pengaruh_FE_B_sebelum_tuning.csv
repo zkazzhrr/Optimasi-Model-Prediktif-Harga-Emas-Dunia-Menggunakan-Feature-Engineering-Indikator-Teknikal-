@@ -1,0 +1,4 @@
+Model,MAE tanpa FE,MAE dengan FE,Perubahan MAE (%),RMSE tanpa FE,RMSE dengan FE,Perubahan RMSE (%),MAPE (%) tanpa FE,MAPE (%) dengan FE,Perubahan MAPE (%) (%)
+LightGBM,63.357,65.649,3.618,86.754,90.146,3.909,1.409,1.45,2.904
+Random Forest,107.213,119.641,11.592,133.212,145.95,9.562,2.336,2.608,11.664
+XGBoost,87.706,125.465,43.051,117.616,149.307,26.944,1.944,2.757,41.824
